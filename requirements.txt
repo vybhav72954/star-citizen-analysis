@@ -1,0 +1,9 @@
+# Build dependencies for the Star Citizen PM analysis pipeline.
+# Verified with Python 3.13. Install with:  pip install -r requirements.txt
+# Then run the scripts FROM THE REPOSITORY ROOT, in this order:
+#   python scripts/build_workbook.py    # -> output/star_citizen_analysis.xlsx
+#   python scripts/make_figures.py      # -> output/figures/*.png
+#   python scripts/build_docx.py        # -> output/opinion_piece.docx
+matplotlib==3.10.9
+openpyxl==3.1.5
+python-docx==1.2.0

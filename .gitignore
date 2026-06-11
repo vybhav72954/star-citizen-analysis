@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# Office lock / temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Third-party source materials (not committed)
+PM.pdf
+cohort_abstracts.pdf
+
+# Internal working files
+CLAUDE.md
+locked_abstract.md
+
+# Output: expose figures and workbook; keep prose files private
+output/*.md
+output/*.docx
+
+# Data: raw/ is empty; citations.json and blockers kept private
+data/
